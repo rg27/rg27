@@ -4,7 +4,7 @@
 
 Dubai, UAE · Philippines
 
-[Portfolio](https://reymar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rey-mar-gualvez-644548173/) · [Email](mailto:gualvezreymar@gmail.com) · [GitHub](https://github.com/rg27)
+[LinkedIn](https://www.linkedin.com/in/rey-mar-gualvez-644548173/) · [Email](mailto:gualvezreymar@gmail.com) · [GitHub](https://github.com/rg27)
 
 ---
 
@@ -63,7 +63,7 @@ Feel free to reach out.
 
 **LinkedIn:** [rey-mar-gualvez](https://www.linkedin.com/in/rey-mar-gualvez-644548173/)
 
-**Portfolio:** [reymar.vercel.app](https://reymar.vercel.app/)
+**GitHub:** [github.com/rg27](https://github.com/rg27)
 
 ---
 
