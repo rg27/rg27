@@ -1,4 +1,5 @@
 # Rey Mar Gualvez
+
 ### Zoho Developer · Integration Specialist · Automation Engineer
 
 Dubai, UAE · Philippines
@@ -49,16 +50,6 @@ REST APIs · JSON · Webhooks · OAuth 2.0 · MySQL · Git
 - Applying AI to document processing and operational workflows.
 - Automating financial processes, invoice extraction, and reconciliation.
 - Exploring backend technologies and modern application architectures.
-
-### GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rg27&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rg27&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" />
-</p>
 
 ---
 
