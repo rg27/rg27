@@ -1,55 +1,92 @@
-### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
-</a>
-<a href="https://twitter.com/thebro_code97">
-  <img align="left" alt="Rey Mar Gualvez's | Twitter" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg" />
-</a>
-<a href="https://www.linkedin.com/in/rey-mar-gualvez-644548173/">
-  <img align="left" alt="Rey Mar Gualvez's | LinkedIN" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
-</a>
+# Hey there! 👋
 
-<br/>
-<br>
+\<a href="[https://twitter.com/thebro_code97](https://twitter.com/thebro_code97)">   \<img align="left" alt="Twitter" width="22px" src="[https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg](https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg)" /> \</a> \<a href="[https://www.linkedin.com/in/rey-mar-gualvez-644548173/](https://www.linkedin.com/in/rey-mar-gualvez-644548173/)">   \<img align="left" alt="LinkedIn" width="22px" src="[https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg](https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg)" /> \</a>
 
-Hi, I'm [Rey Mar Gualvez](reymar.vercel.app/), a passionate self-taught Full Stack web developer and a freelance software developer from Philippines. I spend my days developing and designing frontend and backend applications. I am specializing Laravel and Ruby on Rails framework on the backend, React.js and NextJS on the frontend and TailwindCSS for styling. 
+\<br/> \<br/>
 
+Hi, I'm [**Rey Mar Gualvez**](https://reymar.vercel.app/), a Zoho Developer and Integration Specialist based in Dubai, UAE.
 
-  <img align="right" alt="GIF" src="https://github.com/rg27/rg27/blob/master/code.gif?raw=true" width="500" height="320" />
-  
-- 💼 Any freelance work? Do reach, [email](mailto:gualvezreymar@gmail.com) :)
-- 💬 Ask me about anything, I am happy to help;
+I specialize in building business solutions, automating workflows, and connecting applications across the Zoho ecosystem. With 5 years of experience in development, I work primarily with **Zoho CRM, Zoho Creator, Deluge, REST APIs, and third-party integrations** to simplify business processes and solve real-world operational challenges.
 
-**Languages and Tools:**  
+My work goes beyond CRM customization. I enjoy building internal business tools, developing custom applications, integrating external platforms, and exploring how AI can improve business automation.
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+Currently exploring more possibilities with **JavaScript, Node.js, Python, and AI-powered automation**.
 
-📊 **This Week I Spent My Time On:**
-<!--START_SECTION:waka-->
-```text
-Zoho CRM and Forms | 26 hrs 31 mins █████░░░░░░   88.26 % 
-Ruby on Rails | 3 hrs 7 mins  █▓░░░░░░░   10.42 % 
-WordPress | 15 mins  ▒░░░░░░░   00.85 % 
-Bootstrap 5 | 6 mins  ░░░░░░░░░   00.34 % 
-```
-<!--END_SECTION:waka-->
+\<img align="right" alt="Coding" src="[https://github.com/rg27/rg27/blob/master/code.gif?raw=true](https://github.com/rg27/rg27/blob/master/code.gif?raw=true)" width="400" />
 
-If you like what I do, maybe consider buying me a coffee/tea 🥺👉👈
+- 💼 Working as a Zoho Developer in Dubai, UAE.
+- ⚙️ Building custom Zoho applications and business process automations.
+- 🔗 Developing integrations using REST APIs, webhooks, and Deluge.
+- 🤖 Exploring AI-powered automation and intelligent business workflows.
+- 🌱 Currently expanding my skills in Node.js and backend development.
+- 💬 Always interested in discussing Zoho, APIs, integrations, and automation.
+- 📫 Reach me at: [gualvezreymar@gmail.com](mailto\:gualvezreymar@gmail.com)
 
-<a href="https://www.buymeacoffee.com/reygualvez" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a>
+---
 
+### 🛠️ Technologies & Tools
 
-📈 My GitHub Stats
+**Zoho Ecosystem**
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=rg27&show_icons=true&theme=gotham" alt="Rey Mar Gualvez" />
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_CRM-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_CRM-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_Creator-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_Creator-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_Books-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_Books-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_WorkDrive-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_WorkDrive-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_Flow-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_Flow-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho_Analytics-E42527?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho_Analytics-E42527?style=flat-square\&logo=zoho\&logoColor=white)" />
+\</p>
 
+**Programming & Development**
 
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Deluge-1677C8?style=flat-square&logo=zoho&logoColor=white](https://img.shields.io/badge/Deluge-1677C8?style=flat-square\&logo=zoho\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
+\</p>
 
+**Integrations & Tools**
 
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-005571?style=flat-square](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white](https://img.shields.io/badge/JSON-000000?style=flat-square\&logo=json\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
+\</p>
+
+---
+
+### 🚀 What I Build
+
+- **Business Process Automation:** Automating repetitive business operations and complex workflows.
+- **CRM Customization:** Custom modules, functions, widgets, workflows, and business logic.
+- **Application Integration:** Connecting Zoho with external platforms through APIs and webhooks.
+- **Custom Business Applications:** Developing internal tools and applications using Zoho Creator.
+- **AI-Powered Automation:** Exploring AI-assisted document processing, data extraction, and intelligent workflows.
+- **Financial & Operational Automation:** Streamlining invoicing, reconciliation, reporting, and other business processes.
+
+---
+
+### 📊 GitHub Stats
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=rg27&show_icons=true&theme=gotham](https://github-readme-stats.vercel.app/api?username=rg27\&show_icons=true\&theme=gotham)" alt="Rey Mar Gualvez's GitHub Stats" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rg27&layout=compact&theme=gotham](https://github-readme-stats.vercel.app/api/top-langs/?username=rg27\&layout=compact\&theme=gotham)" alt="Most Used Languages" />
+\</p>
+
+---
+
+### ☕ Support My Work
+
+If you like what I do, consider buying me a coffee!
+
+\<a href="[https://www.buymeacoffee.com/reygualvez](https://www.buymeacoffee.com/reygualvez)" target="\_blank">
+&#x20; \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-red.png](https://cdn.buymeacoffee.com/buttons/v2/default-red.png)" alt="Buy Me A Coffee" width="150" />
+\</a>
